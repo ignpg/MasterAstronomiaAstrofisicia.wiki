@@ -106,4 +106,4 @@ Por su parte, el tener observatorios distribuidos por diferentes longitudes de l
 
 ## Análisis en tiempo real
 
-Si bien no disponemos de una etapa de clasificación automatizada, creo que no es tan crucial. Tenemos un software que tarda entorno a 
+Si bien no disponemos de una etapa de clasificación automatizada, creo que no es tan crucial. Tenemos un software que en la actualidad tarda entorno a 3-4 min para imágenes del plano galáctico y 1 min para el resto de regiones. Esto se traduce en una rápida respuesta de confirmación por parte de B1B, y una vez dicha confirmación se produce se envía un análisis preliminar a B2, con espectro incluido (cuando sale). Todo esto sin interacción humana.
