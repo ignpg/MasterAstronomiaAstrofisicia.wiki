@@ -1,28 +1,34 @@
-He buscado diferentes proyectos cuyos objetivos interseccionen con alguno de los nuestros, desde la toma automática de imágenes de gran campo, pasando por su análisis, calibración y extracción, y terminando en la emisión de alertas de los transitorios encontrados.
-
-Os dejo aquí lo que encontré:
+He buscado diferentes proyectos cuyos objetivos interseccionen con alguno de los nuestros, desde la toma automática de imágenes de gran campo, pasando por su análisis, calibración y extracción, y terminando en la emisión de alertas de los transitorios encontrados. Os dejo aquí lo que encontré:
 
 Estado del arte en cuestiones de detección y clasificación de eventos transitorios:
 [Apr 2021] Real-Time detection and classification of astronomical transient events: The state-of-the-art, https://arxiv.org/abs/2105.00089
 
 De aquí he sacado los siguientes proyectos:
 
-1. Catalina Real-time Transient Survey (CRTS)
-2. Legacy Survey of Space and Time (LSST o Vera C. Rubin)
-3. The Panoramic Survey Telescope and Rapid Response System (Pan-STARRS)
-4. Zwicky Transient Factory (ZTF)
+1. Catalina Real-time Transient Survey (**CRTS**)
+2. Legacy Survey of Space and Time (**LSST** o Vera C. Rubin)
+3. The Panoramic Survey Telescope and Rapid Response System (**Pan-STARRS**)
+4. Zwicky Transient Factory (**ZTF**) [Continuación del Palomar Transient Factory (**PTF**)]
 
 A los que he añadido los siguientes:
 
-5. All Sky Automated Survey (ASAS)
-6. Sloan Digital Sky Survey (SDSS)
+5. All Sky Automated Survey for Supernovae (**ASAS-SN**) [Continuación de All Sky Automated Survey (**ASAS**)]
+6. Sloan Digital Sky Survey (**SDSS**)
+
+A continuación recojo toda la literatura que he ido recopilando:
 
 # CRTS
 * Objetivo: Monitorización de galaxias confirmadas espectroscópicamente con SDSS en busca de SNe.
-* Instrumentación (http://crts.caltech.edu/Telescopes.html): 
-> 1. MLS: Reflector f/1.6. 10560x10560 CCD. Campo de visión de 5 grados cuadrados. Manitud límite 21.5 en V.
-> 1. CSS: 
-> 1. 
+* Instrumentación (https://catalina.lpl.arizona.edu/about/facilities/telescopes): 
+  1. MLS-1: 1.5 m. Reflector f/1.6. 10560x10560 CCD. Campo de visión de 5 grados cuadrados. Manitud límite 21.5 en V.
+  1. MLS-2: 1.0 m. Reflector f/2.6. 2048x2048 CCD. Campo de visión de 0.3 grados cuadrados. Magnitud límite 22.0 en V.
+  1. CSS: 0.7 m. Catadióptrico f/1.8. 10560x10560 CCD. Campo de visión de 19.4 grados cuadrados. Magnitud límite 19.5 en V.
+  1. SSS
+
+* Particularidades: 
+> No usan filtros. Para la calibración fotométrica usan la banda V mediante una transformación descrita en [Drake et al. [2013]](https://arxiv.org/abs/1211.2866)
+> No barre indistintamente todo el cielo disponible. Tienen una lista de unas ~1.4 millones de galaxias a z < 0.5 a las cuales imponen 2 condiciones: (1) lejanía con fuentes brillantes y (2) descarte de la zona del plano galáctico abs(Latitud) < 15 grados.
+
 Resumen de 9 años de funcionamiento: https://arxiv.org/abs/1810.01448
 
 
