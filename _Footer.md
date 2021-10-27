@@ -34,6 +34,7 @@ _Descripcción obsoleta, ha sido mejorada hace un par de años pero los artícul
   * Para el análisis de las imágenes siguen dos estrategias:
     1. Cotejo de las detecciones encontradas en una imagen con un catálogo propio elaborado sumando imágenes previas de la msima región del cielo.
     1. Diferencia entre imágenes. La rutina de observación para una misma región del cielo es la toma de 4 imágenes separadas 10 minutos en el tiempo.
+
 Resumen de 9 años monitorizando galaxias: https://arxiv.org/abs/1810.01448
 
 # [Pan-STARRS](https://arxiv.org/abs/1612.05560)
@@ -55,6 +56,12 @@ El objetivo es disponer de otros dos telescopios iguales, haciendo un total de 4
     1. Moving Object Processing System: No tenemos nada que se encargue de esto.
     1. Publised Science Products Subsystem: Por último, esto encajaría con la base de datos que tenemos.
 
+THE PAN-STARRS DATA PROCESSING SYSTEM
+https://arxiv.org/abs/1612.05240
+
+PAN-STARRS PHOTOMETRIC AND ASTROMETRIC CALIBRATION
+https://arxiv.org/abs/1612.05242
+
 # [ZTF](https://arxiv.org/pdf/1902.01932.pdf)
 
 ## Objetivo
@@ -64,7 +71,7 @@ Búsqueda de transitorios en el cielo a la par que servir como precursor para el
 Reutilizan y mejoran el telescopio [P48](https://sites.astro.caltech.edu/palomar/about/telescopes/oschin.html) de 1.2m de su misión predecesora, Palomar Transient Factory (PTF). 47 grados cuadrados de campo de visión.
 
 ## Particularidades
-  * Usa filtros g, r e i del conjunto SLOAN.
+  * Usa filtros g, r e i propios (http://svo2.cab.inta-csic.es/svo/theory/fps3/index.php?mode=browse&gname=Palomar&gname2=ZTF).
   * El análisis de las detecciones se basa en la diferencia entre imágenes. Al finalizar cada noche, se apilan las imágenes de una misma región del cielo y será usada la siguiente vez que se observe dicha región.
   * La configuración que tenía en su precursor (PTF) era muy parecido a lo que tenemos ahora, donde el telescopio de gran campo (P48) barría el cielo y las detecciones eran enviadas al segundo telescopio (P60) para realizar un seguimiento, aúnque no hacen mención alguna a este segundo telescopio en los artículos más recientes.
 
@@ -77,7 +84,9 @@ Monitorización de todo el cielo en busca de SNe cercanas y otros transitorios l
 Sobre una misma montura tienen instalados varios teleobjetivos de 14 cm de apertura. Campo de visión de 20 grados cuadrados. Magnitud límite de 17 en V.
 
 ## Particularidades
-https://arxiv.org/abs/2108.04839
+* Este proyecto comenzó en el [1997](https://arxiv.org/pdf/astro-ph/9712146.pdf) con el objetivo de mapear el cielo en busca de estrellas variables. Pasada casi una década de su primer prototipo ([2003](https://arxiv.org/abs/astro-ph/0210283),[2004](https://arxiv.org/abs/astro-ph/0401125),[2004](https://arxiv.org/abs/astro-ph/0406256),[2004](https://arxiv.org/abs/astro-ph/0412645) y [2005](https://arxiv.org/abs/astro-ph/0508017)), surgió un nuevo 'spinoff' en búsca de SNe: [2013−2014](https://arxiv.org/abs/1604.00396), [2015](https://arxiv.org/abs/1610.03061), [2016](https://arxiv.org/abs/1704.02320) y [2017](https://arxiv.org/abs/1706.07060).
+* Ya más reciente, este [mismo año](https://arxiv.org/abs/2108.04839) han publicado su estrategia de seguimiento para las alertas emitidas por LVC, donde imponen un límite en MPc y comprueban si la probabilidad de que uno de los cuerpos implicados sea una estrella de neutrones es mayor al 60%.
+
 
 # Comparativa de los proyectos con BOOTES
 
@@ -102,8 +111,16 @@ Pudiendo barrer el cielo entre cada 0.43 y 0.64 días. Ésta configuración rela
 
 No he visto que hagan mención al descarte de los falsos positivos detectados durante el procesamiento de las imágenes, pero la dupla de B1A y B1B rastreando y confirmando sin duda que es otro aspecto crucial en el descubrimiento de transitorios. 
 
-Por su parte, el tener observatorios distribuidos por diferentes longitudes de la tierra nos permite realizar un seguimiento cuasi-continuo de las detecciones que realizamos. No he visto dicha distribución en ninguno de los proyectos mencionados arriba, llegando incluso a ver planificaciones de situar 4 telescopios juntos cono tiene previsto Pan-STARRS. Si he visto que ASAS-SN cubre diferente latitudes, pudiendo mapear toda la esfera celeste, algo que podremos igualar con Sudafrica y Chile.
+Por su parte, el tener observatorios distribuidos por diferentes longitudes de la tierra nos permite realizar un seguimiento cuasi-continuo de las detecciones que realizamos. He visto que solo ASAS-SN tiene una cobertura similar, llegando incluso a ver planificaciones de situar 4 telescopios juntos cono tiene previsto Pan-STARRS.
+
+## Barrido indiscriminado de todo el cielo
+
+Si bien tenemos proyectos como Pan-STARRS que realizan un barrido de todo el cielo como lo hacemos nosotros, otros proyectos se limitan bien a la monitorización de objetos en particular o bien descartan regiones importantes como el plano galáctico.
 
 ## Análisis en tiempo real
 
-Si bien no disponemos de una etapa de clasificación automatizada, creo que no es tan crucial. Tenemos un software que en la actualidad tarda entorno a 3-4 min para imágenes del plano galáctico y 1 min para el resto de regiones. Esto se traduce en una rápida respuesta de confirmación por parte de B1B, y una vez dicha confirmación se produce se envía un análisis preliminar a B2, con espectro incluido (cuando sale). Todo esto sin interacción humana.
+Si bien no disponemos de una etapa de clasificación automatizada, pienso que no es tan crucial. Tenemos un software que en la actualidad tarda entorno a 3-4 min para imágenes del plano galáctico y 1 min para el resto de regiones. Esto se traduce en una rápida respuesta de confirmación por parte de B1B, y una vez dicha confirmación se produce se envía un análisis preliminar a B2, con espectro incluido (cuando sale). Todo esto sin interacción humana.
+
+## Recursos
+
+Por último, creo que también cabría mencionar el hecho de que esta nueva funcionalidad de la red BOOTES no ha necesitado de nueva infraestructura (salvo la del servidor para procesar las imágenes), si no que se ha aprovechado la que ya había. Respetando la finalidad principal del proyecto, se ha propuesto como objetivo el darle uso al tiempo muerto entre alerta y alerta de la red GCN para ampliar la funcionalidad de la red de observatorios.
